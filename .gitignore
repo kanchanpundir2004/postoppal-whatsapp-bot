@@ -17,3 +17,5 @@ venv/
 # Uploads & indexes
 uploads/
 faiss_gemini_index/
+req
+
