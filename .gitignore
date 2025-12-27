@@ -1,4 +1,19 @@
-.whats-ai/
-uploads/
+# Environment files
 .env
-faiss_index_constitution
+.env.example
+
+# Local databases
+sessions.db
+
+# Tunnels & binaries
+ngrok.exe
+
+# Python
+__pycache__/
+*.pyc
+env/
+venv/
+
+# Uploads & indexes
+uploads/
+faiss_gemini_index/
